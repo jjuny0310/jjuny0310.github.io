@@ -86,13 +86,13 @@ li,.desc,.about p{text-wrap:pretty}
 .skill-row ul{list-style:none;padding:0}
 .skill-row li{margin:0 0 .3rem}
 
-/* 논문과 수상, 기타: 이름표는 내어쓰기로 둔다. position을 쓰면 PDF 글자 순서에서 항목이 꼬리말 뒤로 밀린다. */
+/* 논문과 수상, 기타: 이름표는 내어쓰기로 둔다. position을 쓰면 PDF 글자 순서가 꼬인다. */
 .kinds{list-style:none;padding:0}
 .kinds li{padding-left:5.6rem;text-indent:-5.6rem;margin:.6rem 0}
 .kinds b{display:inline-block;width:5.6rem;text-indent:0;font-weight:650}
 
-.foot{margin-top:8rem;padding-top:2rem;padding-bottom:4rem;border-top:1px solid var(--rule);font-size:1.35rem;color:var(--faint)}
-.foot a{color:var(--muted)}
+/* 꼬리말이 없으므로 맨 아래 여백은 본문에 준다. .wrap의 좌우 폭을 덮지 않게 padding-bottom만 쓴다. */
+main{padding-bottom:8rem}
 
 @media screen and (max-width:767px){
   .wrap{width:calc(100% - 36px)}
@@ -122,7 +122,7 @@ li,.desc,.about p{text-wrap:pretty}
   .skill-row{padding:.9rem 0}
   .about p+p{margin-top:.3rem}
   h4{break-after:avoid}
-  .foot{margin-top:3rem;padding-bottom:0}
+  main{padding-bottom:0}
 }
 </style>
 </head>
@@ -152,9 +152,8 @@ li,.desc,.about p{text-wrap:pretty}
 <section class="sec about" id="about">
   <h3>About Me</h3>
   <p>Java와 Spring Boot, Python과 Flask를 주로 쓰는 3년 차 백엔드 개발자로, <strong>누적 회원 2,900만 명, 월 이용자 1,100만 명</strong>의 중고거래 플랫폼에서 상품과 배송 서버, 판매자 지원 도구, 사내 운영 시스템을 개발해 왔습니다.</p>
-  <p>API 서버 안에서 돌던 배치를 <mark>별도 서버로 분리</mark>하고, 모아서 처리하던 일을 <mark>이벤트로 바로 처리</mark>하도록 바꾸는 작업을 맡아 왔습니다.</p>
-  <p>누군가 해 주면 좋은 일을 먼저 찾아 <mark>동료의 시간을 아끼는 것</mark>을 좋아합니다. 상품 API 서버의 Java 업그레이드를 직접 과제로 올려 진행했고, 담당자가 손으로 세던 현황 집계는 매일 아침 오는 슬랙 알림으로 바꿨습니다.</p>
-  <p>현재는 거래플랫폼개발팀에서 문앞택배와 우체국 방문택배 연동을 주요 업무로 하고 있습니다.</p>
+  <p>상품이 등록되고, 걸러지고, 배송되는 과정을 차례로 맡아 왔습니다. 판매자가 엑셀로 상품을 한 번에 올리는 일괄 등록, 사기 문구와 이미지를 걸러 자동으로 제재하는 기능, 문앞택배와 우체국 방문택배 연동을 개발했습니다.</p>
+  <p>기능 개발과 함께 서버 구조도 고쳐 왔습니다. API 서버 안에서 돌던 배치를 <mark>별도 서버로 분리</mark>하고, 모아서 처리하던 일을 <mark>이벤트로 바로 처리</mark>하도록 바꿨으며, Java는 17로, 캐시는 Valkey로 옮겼습니다.</p>
 </section>
 
 <section class="sec" id="experience">
@@ -400,10 +399,6 @@ li,.desc,.about p{text-wrap:pretty}
 </section>
 
 </main>
-
-<footer class="wrap foot">
-  <p>이용준 - <a href="mailto:jjuny7712@gmail.com">jjuny7712@gmail.com</a></p>
-</footer>
 
 <script>
 // 내 PC에서 열 때만 phone.local.js의 전화번호를 보여 준다. 그 파일은 저장소에 올리지 않는다(.gitignore).
