@@ -1,4 +1,4 @@
-이 이력 페이지의 레이아웃과 스타일 값은 Modern Resume Theme을 따랐다.
+이 이력 페이지의 첫 버전은 Modern Resume Theme의 레이아웃과 스타일 값을 따랐다. 지금 페이지는 섹션 구성과 원형 아이콘 모양만 이어받고 스타일은 새로 작성했다.
 https://github.com/sproogen/modern-resume-theme
 
 The MIT License (MIT)

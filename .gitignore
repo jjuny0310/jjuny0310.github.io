@@ -1,3 +1,8 @@
 # 전화번호가 든 파일은 공개하지 않는다.
 phone.local.js
 *.pdf
+# 디자인 시안과 내용 원본은 공개하지 않는다.
+draft-*.html
+_content.html
+# IDE 설정은 올리지 않는다.
+.idea/
